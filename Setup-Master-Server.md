@@ -6,3 +6,6 @@ sudo apt-get install wget;sudo apt-get install unzip;wget "https://github.com/Bl
 You also have to set up a proxy tunnel, cause the server is only listening to localhost. We included example config files for `apache2` and `nginx` for you in the zip :)
 
 You can start it later on by running `./start.sh`
+
+#PHP master server
+If you're server doesn't support python you can find a PHP alternative by TheIndra here https://github.com/TheIndra55/gtamasterserver
